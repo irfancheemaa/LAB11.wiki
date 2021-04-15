@@ -29,23 +29,41 @@ c. Design/ implementation(include screenshots with explanations)
 
 6. The following images are for adding additional layer as is it stated in the assignment. Everything before that did not change.  
 •	Convolutional input layer, 32 feature maps with a size of 3×3 and a rectifier activation function.
+
 •	Dropout layer at 20%.
+
 •	Convolutional layer, 32 feature maps with a size of 3×3 and a rectifier activation function.
+
 •	Max Pool layer with size 2×2.
+
 •	Convolutional layer, 64 feature maps with a size of 3×3 and a rectifier activation function.
+
 •	Dropout layer at 20%.
+
 •	Convolutional layer, 64 feature maps with a size of 3×3 and a rectifier activation function.
+
 •	Max Pool layer with size 2×2.
+
 •	Convolutional layer, 128 feature maps with a size of 3×3 and a rectifier activation function.
+
 •	Dropout layer at 20%.
+
 •	Convolutional layer,128 feature maps with a size of 3×3 and a rectifier activation function.
+
 •	Max Pool layer with size 2×2.
+
 •	Flatten layer.
+
 •	Dropout layer at 20%.
+
 •	Fully connected layer with 1024 units and a rectifier activation function.
+
 •	Dropout layer at 20%.
+
 •	Fully connected layer with 512 units and a rectifier activation function.
+
 •	Dropout layer at 20%.
+
 •	Fully connected output layer with 10 units and a Softmax activation function
 
 ![](https://github.com/irfancheemaa/LAB11/blob/main/screenshots/7.JPG)

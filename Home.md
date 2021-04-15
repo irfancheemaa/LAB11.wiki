@@ -1,5 +1,8 @@
 Welcome to the LAB11 wiki!
 
+The first model with few layers had an test accuracy of 0.6462 with test loss of 1.0771. The second model with the additional layers had an accuracy of 0.7868 with test loss of 0.6969. When comparing the two models, the second model presented as a better model. Adding additional layers did improve the accuracy but after few test images were compared against each of the model, both models performed poorly and one was not better at predicting the class over the other. This could be because parameters need to be changed, like the batch size and the number of epochs. Perhaps the model needs more training before it can predict accurately. 
+
+
 a. Description about the ICP
 
 --- Using CIFAR-10 dataset for image classification with CNN. Training and evaluating the model.

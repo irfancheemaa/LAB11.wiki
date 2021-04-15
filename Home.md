@@ -27,6 +27,40 @@ c. Design/ implementation(include screenshots with explanations)
 5. Finally looking at the predictions.
 ![](https://github.com/irfancheemaa/LAB11/blob/main/screenshots/6.JPG)
 
+6. The following images are for adding additional layer as is it stated in the assignment. Everything before that did not change.  
+•	Convolutional input layer, 32 feature maps with a size of 3×3 and a rectifier activation function.
+•	Dropout layer at 20%.
+•	Convolutional layer, 32 feature maps with a size of 3×3 and a rectifier activation function.
+•	Max Pool layer with size 2×2.
+•	Convolutional layer, 64 feature maps with a size of 3×3 and a rectifier activation function.
+•	Dropout layer at 20%.
+•	Convolutional layer, 64 feature maps with a size of 3×3 and a rectifier activation function.
+•	Max Pool layer with size 2×2.
+•	Convolutional layer, 128 feature maps with a size of 3×3 and a rectifier activation function.
+•	Dropout layer at 20%.
+•	Convolutional layer,128 feature maps with a size of 3×3 and a rectifier activation function.
+•	Max Pool layer with size 2×2.
+•	Flatten layer.
+•	Dropout layer at 20%.
+•	Fully connected layer with 1024 units and a rectifier activation function.
+•	Dropout layer at 20%.
+•	Fully connected layer with 512 units and a rectifier activation function.
+•	Dropout layer at 20%.
+•	Fully connected output layer with 10 units and a Softmax activation function
+
+![](https://github.com/irfancheemaa/LAB11/blob/main/screenshots/7.JPG)
+
+7. Compiled the data using 25 epochs , learning rate set to 0.01, and other parameter shown below in the image.
+![](https://github.com/irfancheemaa/LAB11/blob/main/screenshots/8.JPG)
+
+8. The model is fitted using 25 epochs with validation spilt of 20%.
+![](https://github.com/irfancheemaa/LAB11/blob/main/screenshots/9.JPG)
+
+9. Plotting the data 
+![](https://github.com/irfancheemaa/LAB11/blob/main/screenshots/10.JPG)
+
+10. Predicting the model against the dataset. 
+![](https://github.com/irfancheemaa/LAB11/blob/main/screenshots/11.JPG)
 
 d. Video link 
 
